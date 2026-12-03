@@ -1,0 +1,45 @@
+# Dependencias y compilaciones
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+
+# Variables de entorno: solo se versiona la plantilla
+.env
+.env.*
+!.env.example
+
+# Despliegue y configuraciones locales
+.vercel/
+.netlify/
+.supabase/
+/supabase/.temp/
+/supabase/.branches/
+
+# SQL, respaldos y datos privados (conservar fuera del repositorio)
+*.sql
+*.sql.gz
+*.dump
+*.backup
+*.sqlite*
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets/
+backups/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Infraestructura reservada: no publicar
+/supabase/
+/tiendas/
+/ESTADO_Y_SEGURIDAD.md
+/GUIA_*.md
